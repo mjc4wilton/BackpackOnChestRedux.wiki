@@ -71,7 +71,7 @@ Removed. Load of chestpack is calculated inside of canAddItemToChestpack.sqf
 No change.
 
 ## fn_removeItemFromChestpack.sqf
-Removed. If still needed open an issue.
+No change.
 
 ## fn_removeMagFromChestpack.sqf
 Removed. If still needed open an issue.
