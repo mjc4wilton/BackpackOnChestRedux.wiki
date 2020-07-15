@@ -62,7 +62,7 @@ Removed. If still needed open an issue.
 No change.
 
 ## fn_clearAllItemsFromChestpack.sqf
-Removed. If still needed open an issue.
+Added optional parameter to clear all variables (Default: true)
 
 ## fn_loadChestpack.sqf
 Removed. Load of chestpack is calculated inside of canAddItemToChestpack.sqf
