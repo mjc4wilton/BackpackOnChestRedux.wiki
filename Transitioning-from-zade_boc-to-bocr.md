@@ -56,7 +56,7 @@ Backpack Variables are a 2-dimensional array in the format `["Variable Name", "V
 No change.
 
 ## fn_addMagToChestpack.sqf
-Removed. If still needed open an issue.
+Added optional parameter to specify quantity (Default: 1)
 
 ## fn_canAddItemToChestpack.sqf
 No change.
