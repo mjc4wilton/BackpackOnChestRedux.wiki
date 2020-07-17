@@ -71,9 +71,11 @@ Removed. Load of chestpack is calculated inside of canAddItemToChestpack.sqf
 No change.
 
 ## fn_removeItemFromChestpack.sqf
-No change.
+Added optional parameter to specify quantity (Default: 1).
+
+Returns the deleted item upon success.
 
 ## fn_removeMagFromChestpack.sqf
-Added optional quantity parameter (Default 1). 
+Added optional parameter to specify quantity (Default: 1).
 
-Returns the magazine upon success.
+Returns the deleted mag upon success.
