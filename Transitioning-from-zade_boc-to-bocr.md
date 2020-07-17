@@ -74,4 +74,6 @@ No change.
 No change.
 
 ## fn_removeMagFromChestpack.sqf
-Removed. If still needed open an issue.
+Added optional quantity parameter (Default 1). 
+
+Returns the magazine upon success.
