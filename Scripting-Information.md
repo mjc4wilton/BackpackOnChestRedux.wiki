@@ -1,0 +1,5 @@
+# Overview
+We have designed Backpack On Chest to be easily expandable through scripts. As such, we have documented most functions that you would need on the wiki which could be found on our [Functions](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Functions) page. Additionally, if you wrote a script for a previous version of Backpack On Chest (before 2.0.0) we have changed many parts of the API. A detailed list of all our changes to help migrate your scripts to the rewrite can be found [here](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Transitioning-from-zade_boc-to-bocr).
+
+# Contribution
+We welcome contributions to the project. Feel free to leave a Pull Request or Issue on our Github. We use the ACE3 / CBA framework for development, which helps speed up and simplify many aspects of development. Documentation for this process can be found on the [ACE3 Wiki](https://ace3mod.com/wiki/development/). 
