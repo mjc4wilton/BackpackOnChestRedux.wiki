@@ -1,3 +1,5 @@
+Links on the function name on each page will bring you directly to the file. The commented header at the top of each file should answer any questions regarding the implementation of a function.
+
 # List of Functions:
 ## Actions:
 ### [bocr_main_fnc_actionOnBack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_actionOnBack.sqf)
@@ -12,12 +14,12 @@
 ### [bocr_main_fnc_removeItemFromChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_removeItemFromChestpack.sqf)
 ### [bocr_main_fnc_removeMagFromChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_removeMagFromChestpack.sqf)
 ## Utility:
-### bocr_main_fnc_addChestpack
-### bocr_main_fnc_chestpack
-### bocr_main_fnc_chestpackContainer
-### bocr_main_fnc_chestpackLoadout
-### bocr_main_fnc_chestpackVariables
-### bocr_main_fnc_removeChestpack
+### [bocr_main_fnc_addChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_addChestpack.sqf)
+### [bocr_main_fnc_chestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_chestpack.sqf)
+### [bocr_main_fnc_chestpackContainer](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_chestpackContainer.sqf)
+### [bocr_main_fnc_chestpackLoadout](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_chestpackLoadout.sqf)
+### [bocr_main_fnc_chestpackVariables](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_chestpackVariables.sqf)
+### [bocr_main_fnc_removeChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_removeChestpack.sqf)
 
 
 
