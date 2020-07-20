@@ -1,3 +1,25 @@
+# List of Functions:
+## Actions:
+### bocr_main_fnc_actionOnBack
+### bocr_main_fnc_actionOnChest
+### bocr_main_fnc_actionSwap
+## Items:
+### bocr_main_fnc_addItemToChestpack
+### bocr_main_fnc_addMagToChestpack
+### bocr_main_fnc_canAddItemToChestpack
+### bocr_main_fnc_clearAllItemsFromChestpack
+### bocr_main_fnc_itemMass
+### bocr_main_fnc_removeItemFromChestpack
+### bocr_main_fnc_removeMagFromChestpack
+## Utility:
+### bocr_main_fnc_addChestpack
+### bocr_main_fnc_chestpack
+### bocr_main_fnc_chestpackContainer
+### bocr_main_fnc_chestpackLoadout
+### bocr_main_fnc_chestpackVariables
+### bocr_main_fnc_removeChestpack
+
+
 # Summary of Functions:
 ## bocr_main:
 ### bocr_main_fnc_actionOnBack
