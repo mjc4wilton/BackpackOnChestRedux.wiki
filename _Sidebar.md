@@ -3,7 +3,7 @@
   * [Installation](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Installation)
   * [Usage](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Usage)
 * Mission-Maker Information
-  * Modules
+  * [Modules](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Modules)
   * Changes in the rewrite
 * Scripting Information
   * [Functions](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Functions)
