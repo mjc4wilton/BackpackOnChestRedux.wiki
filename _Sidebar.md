@@ -1,5 +1,5 @@
 * [Home](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Home)
-* User Information
+* [User Information](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/User-Information)
   * [Installation](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Installation)
   * [Usage](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Usage)
 * [Modules](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Modules)
