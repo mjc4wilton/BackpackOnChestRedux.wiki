@@ -23,13 +23,9 @@ Removed. Use `bocr_main_fnc_chestpackMagazines`
 Modified parameters.
 
 > PARAMETERS:
-
 > 0: Unit  <OBJECT>
-
 > 1: Backpack Classname <STRING>
-
 > 2: Backpack Loadout <ARRAY>
-
 > 3: Backpack Variables <ARRAY>
 
 * Backpack Loadout can be generated from `((getUnitLoadout _unit) select 5) select 1;`
