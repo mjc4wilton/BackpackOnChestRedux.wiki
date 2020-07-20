@@ -1,16 +1,16 @@
 # List of Functions:
 ## Actions:
-### [bocr_main_fnc_actionOnBack](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/bocr_main_fnc_actionOnBack)
-### [bocr_main_fnc_actionOnChest](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/bocr_main_fnc_actionOnChest)
-### [bocr_main_fnc_actionSwap](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/bocr_main_fnc_actionSwap)
+### [bocr_main_fnc_actionOnBack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_actionOnBack.sqf)
+### [bocr_main_fnc_actionOnChest](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_actionOnChest.sqf)
+### [bocr_main_fnc_actionSwap](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_actionSwap.sqf)
 ## Items:
-### bocr_main_fnc_addItemToChestpack
-### bocr_main_fnc_addMagToChestpack
-### bocr_main_fnc_canAddItemToChestpack
-### bocr_main_fnc_clearAllItemsFromChestpack
-### bocr_main_fnc_itemMass
-### bocr_main_fnc_removeItemFromChestpack
-### bocr_main_fnc_removeMagFromChestpack
+### [bocr_main_fnc_addItemToChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_addItemToChestpack.sqf)
+### [bocr_main_fnc_addMagToChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_addMagToChestpack.sqf)
+### [bocr_main_fnc_canAddItemToChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_canAddItemToChestpack.sqf)
+### [bocr_main_fnc_clearAllItemsFromChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_clearAllItemsFromChestpack.sqf)
+### [bocr_main_fnc_itemMass](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_itemMass.sqf)
+### [bocr_main_fnc_removeItemFromChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_removeItemFromChestpack.sqf)
+### [bocr_main_fnc_removeMagFromChestpack](https://github.com/mjc4wilton/BackpackOnChestRedux/blob/master/addons/main/functions/fnc_removeMagFromChestpack.sqf)
 ## Utility:
 ### bocr_main_fnc_addChestpack
 ### bocr_main_fnc_chestpack
