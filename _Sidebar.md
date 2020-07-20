@@ -4,4 +4,5 @@
   * [Usage](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Usage)
 * Mission-Maker Information
 * Scripting Information
+  * [Functions](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Functions)
   * [Transitioning to the rewrite](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/Transitioning-from-zade_boc-to-bocr)
