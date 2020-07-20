@@ -8,7 +8,7 @@ The overall workflow of the project is the same, minus the naming change and som
 Notice: All functions are now called with the `bocr_main_` prefix instead of `zade_boc_`. `zade_boc_fnc_chestpack` is now called by `bocr_main_fnc_chestpack`.
 
 ## fn_ChestpackItems.sqf
-Replaced with `bocr_main_fnc_chestpackLoadout`
+* Replaced with `bocr_main_fnc_chestpackLoadout`
 
 Example Return: 
 `[["rhsusf_mag_6Rnd_M433_HEDP",2,6],
@@ -17,10 +17,10 @@ Example Return:
 [["rhs_weap_m4a1_blockII_grip_bk","hlc_muzzle_Gunfighter_comp","rhs_acc_2dpZenit_ris","rhsusf_acc_g33_xps3",["rhs_mag_30Rnd_556x45_M855A1_PMAG",30],[],"rhs_acc_grip_ffg2"],1]]`
 
 ## fn_ChestpackMagazines.sqf
-Removed. Use `bocr_main_fnc_chestpackMagazines`
+* Removed. Use `bocr_main_fnc_chestpackMagazines`
 
 ## fn_addChestpack.sqf
-Modified parameters.
+* Modified parameters.
 
 > PARAMETERS:  
 > 0: Unit  <OBJECT>  
@@ -28,24 +28,22 @@ Modified parameters.
 > 2: Backpack Loadout <ARRAY>  
 > 3: Backpack Variables <ARRAY>  
 
-* Backpack Loadout can be generated from `((getUnitLoadout _unit) select 5) select 1;`
-* Backpack Variables are a 2-dimensional array in the format `["Variable Name", "Variable Value"]`
+  * Backpack Loadout can be generated from `((getUnitLoadout _unit) select 5) select 1;`
+  * Backpack Variables are a 2-dimensional array in the format `["Variable Name", "Variable Value"]`
 
 ## fn_addMagToChestpack.sqf
-Added optional parameter to specify quantity (Default: 1)
+* Added optional parameter to specify quantity (Default: 1)
 
 ## fn_clearAllItemsFromChestpack.sqf
-Added optional parameter to clear all variables (Default: true)
+* Added optional parameter to clear all variables (Default: true)
 
 ## fn_loadChestpack.sqf
-Removed. Load of chestpack is calculated inside of bocr_main_fnc_canAddItemToChestpack.sqf
+* Removed. Load of chestpack is calculated inside of bocr_main_fnc_canAddItemToChestpack.sqf
 
 ## fn_removeItemFromChestpack.sqf
-Added optional parameter to specify quantity (Default: 1).
-
-Returns the deleted / modified item upon success.
+* Added optional parameter to specify quantity (Default: 1).
+* Returns the deleted / modified item upon success.
 
 ## fn_removeMagFromChestpack.sqf
-Added optional parameter to specify quantity (Default: 1).
-
-Returns the deleted / modified magazine upon success.
+* Added optional parameter to specify quantity (Default: 1).
+* Returns the deleted / modified magazine upon success.
