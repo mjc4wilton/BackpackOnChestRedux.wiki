@@ -2,7 +2,7 @@
 ## Actions:
 ### [bocr_main_fnc_actionOnBack](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/bocr_main_fnc_actionOnBack)
 ### [bocr_main_fnc_actionOnChest](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/bocr_main_fnc_actionOnChest)
-### bocr_main_fnc_actionSwap
+### [bocr_main_fnc_actionSwap](https://github.com/mjc4wilton/BackpackOnChestRedux/wiki/bocr_main_fnc_actionSwap)
 ## Items:
 ### bocr_main_fnc_addItemToChestpack
 ### bocr_main_fnc_addMagToChestpack
