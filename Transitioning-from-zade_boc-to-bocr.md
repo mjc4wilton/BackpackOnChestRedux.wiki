@@ -22,15 +22,11 @@ Removed. Use `bocr_main_fnc_chestpackMagazines`
 ## fn_addChestpack.sqf
 Modified parameters.
 
-> PARAMETERS:
-
-> 0: Unit  <OBJECT>
-
-> 1: Backpack Classname <STRING>
-
-> 2: Backpack Loadout <ARRAY>
-
-> 3: Backpack Variables <ARRAY>
+> PARAMETERS:  
+> 0: Unit  <OBJECT>  
+> 1: Backpack Classname <STRING>  
+> 2: Backpack Loadout <ARRAY>  
+> 3: Backpack Variables <ARRAY>  
 
 * Backpack Loadout can be generated from `((getUnitLoadout _unit) select 5) select 1;`
 * Backpack Variables are a 2-dimensional array in the format `["Variable Name", "Variable Value"]`
